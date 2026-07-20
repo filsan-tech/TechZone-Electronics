@@ -1,8 +1,7 @@
 # TechZone Electronics
 
-## Student Information
 
-Name: Filsan
+Name: Filsan nshutimagara
 
 Course: Management Information Systems (MIS)
 
@@ -29,36 +28,20 @@ TechZone Electronics is an online electronics store created using Wix. The websi
 
 ## Sample Products
 
-- HP Pavilion Laptop
+ Laptop
 - Desktop Computer
 - Gaming PC
 - Smartphone
 - Wireless Mouse
 - Mechanical Keyboard
-- Wireless Headphones
-- USB Flash Drive
+  
 
 ## Live Website
 
-Paste your Wix website link here.
 
-Example:
+https://nshutimagarafilsan.wixsite.com/techzone-electronics
 
-https://your-store.wixsite.com/techzone
 
-## Screenshots
 
-Upload the screenshots to this repository and they will appear here.
-
-## Challenges
-
-- Choosing a suitable website template.
-- Organizing product categories.
-- Replacing sample products with electronics.
-
-## Lessons Learned
-
-- How to build an e-commerce website using Wix.
-- How to organize products.
 - How to publish a website.
 - How GitHub is used to document projects.
